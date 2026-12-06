@@ -2,8 +2,6 @@
 
 Мутатор заменяет обычную Shock Rifle и её боеприпасы на лавовые. У винтовки яркая анимированная вставка, а у луча, плазменного ядра, вспышек и комбо сохранены рисунок и анимация штатных эффектов. Текстуры эффектов переведены в янтарно-оранжевую палитру. У патронов сохранены форма и детали оригинальной модели.
 
-![Lava Shock Rifle в командном матче на DM-Goliath](images/beam.jpg)
-
 ## Как играть
 
 1. Скачайте ZIP из раздела [Releases](https://github.com/zerth444/ut2004-lava-shock-rifle/releases/latest).
@@ -26,15 +24,9 @@
 
 ## Скриншоты
 
-[Галерея кадров на DM-Goliath](images/gallery.jpg) · [Сравнение с оригинальной Shock Rifle](images/stock-comparison.jpg)
-
-| Винтовка | Плазменная сфера |
+| Луч | Комбо |
 |---|---|
-| [![Раскалённая вставка на корпусе](images/rifle.jpg)](images/rifle.jpg) | [![Лавовая сфера в полёте](images/plasma.jpg)](images/plasma.jpg) |
-| **Поджог** | **Комбо** |
-| [![Горение после попадания](images/burn.jpg)](images/burn.jpg) | [![Взрыв сферы при попадании луча](images/combo.jpg)](images/combo.jpg) |
-| **Патроны** | |
-| [![Лавовые ядра на штатной точке подбора](images/ammo.jpg)](images/ammo.jpg) | |
+| [![Лавовый луч на DM-Goliath](images/beam.jpg)](images/beam.jpg) | [![Взрыв сферы на DM-Goliath](images/combo.jpg)](images/combo.jpg) |
 
 ## Исходники
 
