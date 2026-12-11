@@ -112,9 +112,30 @@ STOCK_EFFECTS = {
 }
 
 
+def write_hud_icons(path):
+    stock = read_texture(path)
+    for name, crop, size in (
+        ("LavaRifleIcon", (250, 110, 330, 145), (128, 64)),
+        ("LavaAmmoIcon", (400, 130, 426, 179), (32, 64)),
+    ):
+        icon = stock.crop(crop)
+        pixels = []
+        for r, g, b, a in icon.getdata():
+            hue, saturation, brightness = rgb_to_hsv(r / 255, g / 255, b / 255)
+            weight = clamp((saturation - 0.09) / 0.23) if 0.40 < hue < 0.92 else 0
+            warm = heat(brightness)
+            pixels.append(tuple(round(original + (new - original) * weight)
+                                for original, new in zip((r, g, b), warm)) + (a,))
+        icon.putdata(pixels)
+        atlas = Image.new("RGBA", size)
+        atlas.paste(icon, (2, 2))
+        atlas.save(DESTINATION / f"{name}.tga")
+
+
 args = ArgumentParser()
 args.add_argument("--shell", type=Path, help="ShockRifleTex0 DDS exported from the installed game")
 args.add_argument("--stock", type=Path, action="append", default=[], help="Directory of textures exported from UT2004")
+args.add_argument("--hud", type=Path, help="Generic.HUD.dds exported from HudContent.utx")
 options = args.parse_args()
 DESTINATION.mkdir(parents=True, exist_ok=True)
 write_art("LavaEmber", 128, ember)
@@ -137,3 +158,5 @@ if options.stock:
         pixels.append(tuple(max(base, arc) for base, arc in zip(base_color, electric)))
     panel.putdata(pixels)
     panel.save(DESTINATION / "LavaPanel.tga")
+if options.hud:
+    write_hud_icons(options.hud)

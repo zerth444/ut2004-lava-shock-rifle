@@ -20,6 +20,8 @@ class LavaArt extends Object abstract;
 #exec TEXTURE IMPORT NAME=LavaPanel FILE=Textures\LavaPanel.tga GROUP=Art LODSET=3
 #exec TEXTURE IMPORT NAME=LavaShell FILE=Textures\LavaShell.tga GROUP=Art LODSET=3
 #exec TEXTURE IMPORT NAME=LavaAmmoShell FILE=Textures\LavaAmmoShell.tga GROUP=Art LODSET=3
+#exec TEXTURE IMPORT NAME=LavaRifleIcon FILE=Textures\LavaRifleIcon.tga GROUP=Art MIPS=OFF LODSET=0 UCLAMPMODE=CLAMP VCLAMPMODE=CLAMP
+#exec TEXTURE IMPORT NAME=LavaAmmoIcon FILE=Textures\LavaAmmoIcon.tga GROUP=Art MIPS=OFF LODSET=0 UCLAMPMODE=CLAMP VCLAMPMODE=CLAMP
 
 struct Article
 {

@@ -23,6 +23,8 @@ defaultproperties
     OldPickup=""
     Skins(0)=Texture'LavaShock2004.Art.LavaShell'
     Skins(1)=Texture'LavaShock2004.Art.LavaPanel'
+    IconMaterial=Texture'LavaShock2004.Art.LavaRifleIcon'
+    IconCoords=(X1=2,Y1=2,X2=82,Y2=37)
     HudColor=(R=255,G=124,B=32,A=255)
     CustomCrosshairColor=(R=255,G=140,B=36,A=255)
     LightHue=19
